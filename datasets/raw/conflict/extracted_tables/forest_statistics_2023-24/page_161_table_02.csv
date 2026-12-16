@@ -1,0 +1,23 @@
+﻿column_1,column_2,column_3,column_4,column_5
+"Sl.
+No.",Name of District,"No. of seedlings
+planted
+(in lakh)","No. of seedlings
+survived
+(in lakh)","Survival
+Percentage"
+1,Thiruvananthapuram,2.64,2.04,77.26
+2,Kollam,1.99,1.61,80.92
+3,Pathanamthitta,1.58,1.24,78.47
+4,Alappuzha,9.50,8.20,86.36
+5,Kottayam,1.14,0.56,48.87
+6,Ernakulam,1.01,0.76,75.09
+7,Idukki,0.39,0.36,92.63
+8,Thrissur,1.40,1.10,78.64
+9,Palakkad,1.55,1.50,96.55
+10,Malappuram,1.87,1.72,92.00
+11,Wayanad,2.43,1.30,53.42
+12,Kozhikkode,1.05,0.83,78.78
+13,Kannur,2.40,1.77,73.75
+14,Kasargode,1.20,0.87,72.62
+Grand ToTal,,30.15,23.86,79.13

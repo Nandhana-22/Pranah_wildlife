@@ -1,0 +1,38 @@
+﻿column_1,column_2,column_3,column_4
+Circle,District,Division,"Extent of
+Encroachment (Ha)"
+"High Range Circle
+Kottayam",Ernakulam,Kothamangalam,434.0366
+,Kottayam,Kottayam,105.8837
+,Idukki,Munnar,1099.6538
+,,Marayoor,0.03
+,,Mankulam,358.4255
+High Range Circle Kottayam Total,,,1998.0296
+"Central Circle
+Thrissur",Thrissur,Thrissur,191.6903
+,,Chalakkudy,0.2644
+,Ernakulam,Malayattoor,127.655
+Central Circle Thrissur Total,,,319.6097
+"Eastern Circle
+Palakkad",Malappuram,Nilambur North,657.8708
+,,Nilambur South,2.12
+,Palakkad,Palakkad,37.685
+,,Mannarkkad,664.2797
+,,Nenmara,237.6512
+Eastern Circle Palakkad Total,,,1599.6067
+"Northern Circle
+Kannur",Kozhikode,Kozhikode,63.679
+,,Kozhikkode TS,0.5165
+,Wayanad,Wayanad South,717.63
+,,Wayanad North,230.5123
+,Kannur,Kannur,50.657
+,Kasargod,Kasargod,22.67
+Northern Circle Kannur Total,,,1085.6648
+"field director,
+(project tiger) KTM",Idukki,Periyar east,4.386
+field director (project tiger) kottayam Total,,,4.386
+"Wildlife Circle
+Palakkad",Kannur,Aralam,2.00
+,Wayanad,Wayanad WL,0.634
+Wildlife Circle Palakkad Total,,,2.634
+Grand Total,,,5024.535

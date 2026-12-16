@@ -1,0 +1,21 @@
+﻿column_1,column_2,column_3,column_4,column_5,column_6,column_7,column_8,column_9,column_10,column_11,column_12,column_13,column_14
+,TABLE 8.2,,,,,,DETAILS OF DIVISION WISE FOREST FIRE INCIDENTS,,,,,,
+,,,,,,,,,,"Area destroyed
+by fire (Ha)",,,"Financial
+loss(₹)"
+,Sl. No.,,,Name of division,,,,,No. of incidents,,,,
+,,,,,,,,,,,,,
+TERRITORIAL DIVISION,,,,,,,,,,,,,
+1,,,Thiruvananthapuram,,,,,,4,1.261,,4000,
+2,,,Thenmala,,,,,,1,32.22,,0,
+3,,,Achenkovil,,,,,,3,9.4,,0,
+4,,,Kottayam,,,,,,35,81.513,,0,
+5,,,Marayoor,,,,,,2,7.25,,0,
+6,,,Kothamangalam,,,,,,12,17.08,,0,
+7,,,Munnar,,,,,,11,24.6,,0,
+8,,,Chalakudy,,,,,,4,70.573,,0,
+9,,,Thrissur,,,,,,6,22.75,,0,
+10,,,Nenmara,,,,,,7,31.65,,0,
+11,,,Palakkad,,,,,,13,17.49,,0,
+12,,,Mannarkad,,,,,,3,29.514,,0,
+13,,,Nilambur South,,,,,,4,11,,0,

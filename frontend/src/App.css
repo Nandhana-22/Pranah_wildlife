@@ -1,0 +1,90 @@
+
+/* ==================================
+   PRANAH NAVIGATION - EXPANDED MENU
+================================== */
+
+.nav-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.nav-dropdown-trigger {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 10px 4px;
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  min-width: 220px;
+  padding: 9px;
+  background: #f6f5ef;
+  border: 1px solid rgba(23, 55, 44, 0.13);
+  box-shadow: 0 14px 35px rgba(16, 40, 31, 0.12);
+  display: none;
+  flex-direction: column;
+  gap: 3px;
+  z-index: 100;
+}
+
+.nav-dropdown-menu.show {
+  display: flex;
+}
+
+.nav-dropdown-menu a {
+  padding: 12px;
+  color: #17372c;
+  text-decoration: none;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+.nav-dropdown-menu a:hover,
+.nav-dropdown-menu a.active {
+  background: #e5e9df;
+}
+
+.nav-dropdown-trigger:hover {
+  color: #a17c51;
+}
+
+@media (max-width: 1050px) {
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 850px) {
+  .nav-dropdown {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-dropdown-trigger {
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 0;
+  }
+
+  .nav-dropdown-menu {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    border: none;
+    background: rgba(220, 228, 216, 0.45);
+  }
+}

@@ -1,0 +1,14 @@
+﻿column_1,column_2,column_3,column_4,column_5
+Circle,"Solar Power
+fencing (km)","Elephant proof
+trench (km)","Elephant proof
+wall (km)",Others (km)
+"SC, Kollam",34.30,6.40,0.10,1.00
+"HRC, Kottayam",8.265,0.11,0.00,0.00
+"CC, Thrissur",56.27,4.20,0.00,0.00
+"EC, Palakkad",23.13,0.00,0.00,0.00
+"NC, Kannur",15.25,0.00,0.00,12.20
+"ABP, Tvpm",0.00,0.00,0.00,0.00
+"FDPT, Kottayam",3.35,0.062,0.00,4.00
+"WL, Palakkad",4.25,0.071,0.00,2.50
+Total,144.815,10.843,0.10,19.70

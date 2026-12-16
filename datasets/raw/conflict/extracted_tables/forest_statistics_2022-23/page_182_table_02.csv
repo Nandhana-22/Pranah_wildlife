@@ -1,0 +1,25 @@
+﻿column_1,column_2,column_3,column_4,column_5,column_6
+"Sl.
+No.",Name of Division,"No. of seedlings
+produced
+(in lakh)","No. of seedlings
+planted
+(in lakh)","No. of seedlings
+survived
+(in lakh)","Survival
+Percentage"
+1,Thiruvananthapuram,2.35,1.69,1.52,90.00
+2,Kollam,2.58,2.06,1.53,74.56
+3,Pathanamthitta,1.55,1.55,1.22,79.12
+4,Alappuzha,9.17,7.00,4.96,70.87
+5,Kottayam,2.41,2.35,1.53,65.23
+6,Ernakulam,1.86,1.86,1.35,72.55
+7,Idukki,1.07,0.98,0.78,79.25
+8,Thrissur,4.43,3.97,2.56,64.49
+9,Palakkad,2.76,2.76,1.88,68.07
+10,Malappuram,1.89,1.48,1.08,73.32
+11,Wayanad,2.04,2.04,1.56,76.55
+12,Kozhikkode,2.41,2.41,1.78,73.76
+13,Kannur,1.91,1.39,1.13,80.84
+14,Kasargode,0.89,0.89,0.66,73.74
+Total,,37.33,32.44,23.55,72.61

@@ -1,0 +1,25 @@
+﻿column_1,column_2,column_3,column_4,column_5,column_6,column_7,column_8
+"Sl.
+No",Category,"Area diverted
+(Ha)","No. of
+cases","Degraded
+Forest Land
+(DFL)
+identified (Ha)","No.of
+cases
+(DFL)","Non Forest
+Land (NFL)
+identified(Ha)","No.of
+cases
+(NFL)"
+4,Encroachment,28588.16,1,57176.00,1,0,0
+5,Hydel,313.00,14,345.42,5,141.48,3
+6,Irrigation,395.84,27,22.69,6,138.06,7
+7,Mining,29.73,1,118.04,1,0,0
+8,Rehabilitation,169.02,2,0,0,0,0
+9,Road,41.1827,30,48.76,5,0,0
+10,School,12.96,5,25.90,2,0,0
+11,Transmission line,756.5749,73,739.86,10,351.99,9
+12,Village electricity,29.736,74,12.91,2,0,0
+13,Others,8036.1633,77,85.26,5,158.20,4
+Total,,38417.8198,338,58646.55,39,789.99,24

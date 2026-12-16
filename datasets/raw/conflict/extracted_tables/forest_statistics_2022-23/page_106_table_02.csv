@@ -1,0 +1,44 @@
+﻿column_1,column_2,column_3,column_4
+"Sl.
+No.",Species,Unit,Quantity
+5,Cheeni,cu.m,125.214
+6,Kumbil,cu.m,10.549
+7,Njaval / Njara,cu.m,54.009
+8,Vatta,cu.m,555.864
+9,Karuva,cu.m,1.219
+10,Vellapine,cu.m,2.250
+11,Cheru,cu.m,4.470
+Total,,,1072.718
+maTChWood,,,
+1,Elavu/Poola,cu.m,700.285
+2,Pala / Mukkampala,cu.m,151.784
+3,Vaka,cu.m,62.946
+4,Matti,cu.m,5.761
+Total,,,920.776
+BoBBinWood,,,
+1,Manjakadambu,cu.m,26.070
+Total,,,26.070
+PenCil Wood SPeCieS,,,
+1,Poochakadambu,cu.m,1.49
+2,Mazhamaram,cu.m,8.597
+3,Eyyoli,cu.m,1.841
+Total,,,11.928
+PaCKinG CaSe Wood,,,
+1,Malaveppu,cu.m,2.774
+2,Vetti,cu.m,0.332
+3,Ambazham,cu.m,1.228
+4,Karingazha,cu.m,1.073
+5,Uthi,cu.m,5.310
+6,Aval,cu.m,47.631
+Total,,,58.348
+PulPWood,,,
+1,Eucalyptus,tonne,35.251
+2,Acacia Auriculiformis,tonne,18275.649
+3,Acacia Mangium,tonne,31.243
+4,Bamboo,tonne,37.750
+5,Reeds,tonne,237.950
+Total,,,18617.840
+oTher CaTeGorieS,,,
+1,Fire wood,tonne,3513.563
+2,Teak Poles,tonne,8411.453
+3,Billets,tonne,1739.065

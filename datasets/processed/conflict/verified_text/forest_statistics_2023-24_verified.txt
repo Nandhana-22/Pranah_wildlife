@@ -1,0 +1,103 @@
+
+================================================================================
+PDF: forest_statistics_2023-24.pdf
+PAGE: 104
+================================================================================
+
+--- PyMuPDF extraction ---
+FOREST STATISTICS  2023-24
+80
+KERALA FOREST DEPARTMENT
+Table 3.8
+Compensation paid to individuals impacted by Human-Wildlife Conflict
+Incidents
+No. of  applicants
+Amount Paid(in lakhs)
+Human death
+184
+709.26
+Human injury
+1603
+603.41
+Cattle loss
+807
+230.11
+Crop damage &Property loss
+8141
+637.02
+Grand Total
+10735
+2179.8
+3.3 Wild Animal Mortality
+Managing instances where wild animals stray into human settlements and pose a threat to lives and 
+property is governed by the Wildlife (Protection) Act, 1972. As per Section 11 of the Act, such ani-
+mals may be captured and translocated when deemed necessary for public safety.
+Wildlife mortality occurs due to both natural causes—such as predation and disease—and human-in-
+duced factors like habitat destruction, poaching, and conﬂict. Kerala, with its rich biodiversity and 
+dense human population, faces challenges in safeguarding species such as elephants, tigers, and deer 
+from these threats. The Kerala Forest Department, along with conservation organizations, actively 
+works to mitigate these risks through habitat protection, conservation programs, and public aware-
+ness campaigns.
+Efforts to reduce wildlife mortality include the establishment of rescue centers, conservation ini-
+tiatives in wildlife corridors, and strict enforcement of wildlife protection laws. However, despite 
+these measures, challenges persist, emphasizing the need for sustained conservation efforts and en-
+vironmentally responible practices to ensure the long-term survival of Kerala’s diverse wildlife. The 
+wildlife mortality count for the year stood at 693, as detailed in the table below.
+Graph 3.1 Trend of Compensation Disbursed for HWC Cases  
+(2014-15 to 2023-24)
+
+
+--- pdfplumber layout extraction ---
+                                                                      
+                                                                      
+     FOREST STATISTICS 2023-24                                        
+                                                                      
+           Graph 3.1 Trend of Compensation Disbursed for HWC Cases    
+           (2014-15 to 2023-24)                                       
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                Table 3.8                             
+          Compensation paid to individuals impacted by Human-Wildlife Conflict
+                                                                      
+             Incidents       No. of applicants Amount Paid(in lakhs)  
+      Human death                184               709.26             
+      Human injury               1603              603.41             
+      Cattle loss                807               230.11             
+      Crop damage &Property loss 8141              637.02             
+                    Grand Total  10735             2179.8             
+                                                                      
+                                                                      
+      3.3 Wild Animal Mortality                                       
+      Managing instances where wild animals stray into human settlements and pose a threat to lives and
+      property is governed by the Wildlife (Protection) Act, 1972. As per Section 11 of the Act, such ani-
+      mals may be captured and translocated when deemed necessary for public safety.
+                                                                      
+      Wildlife mortality occurs due to both natural causes—such as predation and disease—and human-in-
+      duced factors like habitat destruction, poaching, and conflict. Kerala, with its rich biodiversity and
+      dense human population, faces challenges in safeguarding species such as elephants, tigers, and deer
+      from these threats. The Kerala Forest Department, along with conservation organizations, actively
+      works to mitigate these risks through habitat protection, conservation programs, and public aware-
+      ness campaigns.                                                 
+      Efforts to reduce wildlife mortality include the establishment of rescue centers, conservation ini-
+      tiatives in wildlife corridors, and strict enforcement of wildlife protection laws. However, despite
+      these measures, challenges persist, emphasizing the need for sustained conservation efforts and en-
+      vironmentally responible practices to ensure the long-term survival of Kerala’s diverse wildlife. The
+      wildlife mortality count for the year stood at 693, as detailed in the table below.
+                                                                      
+                                                                      
+     80                                                               
+              KERALA FOREST DEPARTMENT                                
+

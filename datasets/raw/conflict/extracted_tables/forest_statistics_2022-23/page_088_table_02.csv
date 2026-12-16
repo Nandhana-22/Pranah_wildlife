@@ -1,0 +1,42 @@
+﻿column_1,column_2,column_3,column_4,column_5
+SI.No.,English Name,Species Name,IUCN,END
+1,"Cochin Forest Cane Turtle (Kerala Forest
+Terrapin, Kavalai Forest Turtle)",Vijayachelys silvatica,EN,WG
+2,Travancore Tortoise (Forsten’s Tortoise),Indotestudo travancorica,VU,WG
+3,"Large-scaled Forest Lizard (Large-scaled
+Calotes)",Calotes grandisquamis,LC,WG
+4,Nilgiri Forest Lizard,Calotes nemoricola,LC,WG
+5,Elliot’s Forest Lizard,Calotes ellioti,LC,WG
+6,Indian Kangaroo Lizard,Otocryptis beddomei,EN,WG
+7,Anamalai Spiny Lizard (Anamalai Salea),Salea anamallayana,LC,WG
+8,Horsfield’s Spiny Lizard (Nilgiri Salea),Salea horsfieldii,LC,WG
+9,Beddome’s Day Gecko,Cnemaspis beddomei,DD,WG
+10,Slender Day Gecko,Cnemaspis gracilis,LC,WG
+11,Indian Day Gecko,Cnemaspis indica,VU,WG
+12,Kottiyur Day Gecko,Cnemaspis kottiyoorensis,NE,KL
+13,Coastal Day Gecko,Cnemaspis littoralis,DD,WG
+14,Mountain Day Gecko,Cnemaspis monticola,DD,KL
+15,Ponmudi Day Gecko,Cnemaspis nairi,NT,WG
+16,Nilgiri Day Gecko,Cnemaspis nilagirica,DD,WG
+17,Ornate Day Gecko (Ornate Dwart Gecko),Cnemaspis ornata,NT,WG
+18,Sispara Day Gecko,Cnemaspis sisparensis,NT,WG
+19,Wayanad Day Gecko,Cnemaspis wynadensi,EN,KL
+20,Anaimalai Gecko,Dravidogecko anamallensis,NT,WG
+21,Prashad’s Gecko,Hemidactylus prashadi,LC,WG
+22,"Blue-bellied Tree Skink (Boulenegr’s Tree
+Skink",Dasia subcaeruleum,EN,WG
+23,Mountain Skink (Inger’s Ponmudi Skink),Eutropis clivicola,EN,KL
+24,"Beddome’s Cat Skink (Beddome’s
+Ristella)",Ristella beddomii,LC,WG
+25,Gunther’s Cat Skink (Gunther’s Ristella),Ristella guentheri,DD,WG
+26,Rurk’s Cat Skink (Rurk’sRistella),Ristella rurkii,VU,WG
+27,Travancore Cat Skink,Ristella travancorica,DD,WG
+28,Beddome’s Ground Skink,Kaestlea beddomii,LC,WG
+29,Two –lined Ground Skink,Kaestlea bilineata,LC,WG
+30,Side-spotted Ground Skink,Kaestlea laterimaculata,VU,WG
+31,Travancore Ground Skink,Kaestlea travancorica,LC,WG
+32,Palni Hills Ground Skink,Kaestlea palnica,DD,WG
+33,"Dussumier’s Litter Skink (Dussumier’s
+Forest Skink)",Sphenomorphus dussumieri,LC,WG
+34,Earless Skink (Five fingered Skink),Chalcides pentadactylus,DD,KL
+35,Thurston’s Worm Snake,Gerrhopilus thurstoni,DD,WG

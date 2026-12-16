@@ -1,0 +1,8 @@
+﻿column_1,column_2,column_3
+Class,Forest cover (km2),Forest cover (% of geographical area)
+Very Dense Forest,2041,5.25
+Moderately Dense Forest,9322,23.99
+Open Forest,10696,27.53
+Total Forest Cover *,22059,56.77
+Scrub,29,0.06
+Non-forest,16771,43.17

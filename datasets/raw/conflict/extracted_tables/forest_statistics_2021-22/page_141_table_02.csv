@@ -1,0 +1,18 @@
+﻿column_1,column_2,column_3,column_4,column_5,column_6
+Circle,"Solar Power
+fencing (km)","Elephant
+proof trench
+(km)","Elephant
+proof wall
+(km)","Stone
+pitched
+trench (km)",Others (km)
+"SC, KLM",120.22,1.11,0.00,0.00,0.00
+"HRC, KTM",9.194,0.00,0.00,0.00,0.00
+"CC, TSR",7.66,0.116,0.00,0.00,0.00
+"EC, PKD",23.35,0.85,0.27,0.00,0.00
+"NC, KNR",39.30,3.70,0.00,0.00,11.50
+"ABP, TVPM",0.00,1.22,0.00,0.00,0.00
+"FDPT, KTM",12.36,1.332,0.00,0.024,0.00
+"WL, PLKD",1.50,0.13,0.194,0.264,0.102
+Total,500.484,151.758,23.914,0.548,11.602

@@ -1,0 +1,39 @@
+﻿column_1,column_2,column_3,column_4,column_5,column_6
+"Sl.
+No.",Division,Range,Check-posts,,"Whether
+it is inter
+state (Y/N)"
+HIGH RANGE CIRCLE KOTTAYAM,,,,,
+7,Kottayam,Kumili,12,Cumbummettu,Y
+,,Erumeli,13,Vazhikadavu,N
+8,Kothamangalam,Thodupuzha,14,Guruthikalam,N
+9,Munnar,Neriyamangalam,15,Thalakkodu,N
+,,Adimali,16,Panamkutty,N
+,,Devikulam,17,Bodimettu,N
+,,,18,Palar,N
+10,Marayoor,Marayoor,19,Chattamunnar,N
+CENTRAL CIRCLE THRISSUR,,,,,
+11,Vazhachal,Charpa,20,Vazhachal,N
+,,Sholayar,21,Malakkappara,Y
+12,Malayattoor,Kalady,22,Kadappara,N
+,,Kuttampuzha,23,Thattekadu,N
+,,Thundathil,24,Boothathankettu,N
+EASTERN CIRCLE PALAKKAD,,,,,
+13,Nenmara,Nelliyampathy,25,Pothundi,N
+,,Kollengode,26,Gopalapuram,Y
+,,,27,Meenakshipuram,Y
+14,Mannarkkadu,Agali,28,Anakkatty,Y
+,,,29,Keralamedu,N
+,,Mannarkkadu,30,Anamooly,N
+,,,31,Inchikunnu,N
+15,Palakkad,Walayar,32,Walayar,Y
+16,Nilambur North,Vazhikkadavu,33,Anamari,Y
+17,Nilambur South,Karulai,34,Cherupuzha,N
+18,Kannur,Kottiyoor,35,Iritty,Y
+19,Kasargod,Kanjangad,36,Panathur,Y
+,,Kasargod,37,Thalappady,Y
+,,,38,Kottayadi,Y
+20,Wayanad (North),Perya,39,Niravilpuzha,N
+21,Wayanad (South),Meppadi,40,Cholady,Y
+,,Kalpetta,41,Lakkidy,N
+,,,,,

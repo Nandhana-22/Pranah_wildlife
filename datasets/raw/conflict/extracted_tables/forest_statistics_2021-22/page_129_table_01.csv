@@ -1,0 +1,30 @@
+﻿column_1,column_2,column_3,column_4,column_5
+"Sl.
+No.",Name of division,"Length of fire
+line (km)","No. of fire
+watchers
+engaged
+(man days)","Expenditure
+(amount in
+rupees)"
+19,Nilambur South,47.4,3173,4307606
+20,Nilambur North,90.25,3149,4428000
+21,Kozhikode,0,5327,4529943
+22,Kannur,91.05,5067,5605000
+23,Wayanad South,0,9609,9962906
+24,Wayanad North,106.45,6014,5862975
+Total,,1707.288,122519,136651224
+Wildlife Division,,,,
+25,Thiruvananthapuram WL,67.3,64,7653000
+26,Shenduruney,52,2027,5870000
+27,Periyar East,184.25,2300,12400000
+28,Periyar West,89.25,2747,5623000
+29,Munnar WL,55.5,368,6404300
+30,Idukki WL,49,1867,4955700
+31,Peechi WL,118.9,4585,3439000
+32,Parambikkulam TR,65.1,3793,5907565
+33,Silent valley NP,109.5,492,5211199
+34,Wayanad WL,255.83,5453,7014000
+35,Aralam WL,14.6,1385,1729355
+Total,,1061.23,25081,66207119
+Grand Total,,2768.518,147600,202858343

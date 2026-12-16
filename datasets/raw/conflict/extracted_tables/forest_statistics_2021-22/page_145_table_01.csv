@@ -1,0 +1,29 @@
+﻿column_1,column_2,column_3
+Name of animal,Division,Number of Animals
+"Southern Circle, Kollam",,
+Leopard,Thiruvananthapuram,1
+Monkey,Thiruvananthapuram,1
+Wild Pig,Thiruvananthapuram,17
+,Ranni,4
+,Thenmala,1
+,Punalur,2
+,Konni,77
+"High Range Circle, Kottayam",,
+Procupine,Munnar,1
+,Marayoor,1
+Wild Pig,Marayoor,2
+,Mankulam,2
+,Kothamangalam,1
+"Central Circle, Thrissur",,
+Wild Pig,Thrissur,34
+,Chalakkudy,1
+,Malayattoor,9
+"Eastern Circle, Palakkad",,
+Sambar Deer,Nenmara,1
+,Mannarkkad,5
+Peacock,Palakkad,1
+,Mannarkkad,11
+Spotted Deer,Mannarkkad,5
+,Palakkad,2
+Indian Elephant,Mannarkkad,2
+,Palakkad,2

@@ -1,0 +1,9 @@
+﻿report_year,administrative_unit,calculated_cattle_loss,published_cattle_loss,difference_cattle_loss,calculated_crop_damage,published_crop_damage,difference_crop_damage,calculated_human_deaths,published_human_deaths,difference_human_deaths,calculated_house_damage,published_house_damage,difference_house_damage,calculated_human_injuries,published_human_injuries,difference_human_injuries,calculated_property_damage,published_property_damage,difference_property_damage,validation_status
+2021-22,SOUTHERN CIRCLE,103,93,10,782,782,0,24,24,0,54,54,0,258,258,0,70,70,0,DOCUMENTED_SOURCE_MISMATCH
+2021-22,HIGH RANGE CIRCLE,65,65,0,509,1295,-786,14,38,-24,39,93,-54,129,387,-258,77,147,-70,DOCUMENTED_SOURCE_MISMATCH
+2021-22,CENTRAL CIRCLE,82,82,0,625,625,0,21,21,0,14,14,0,196,196,0,142,142,0,PASSED
+2021-22,EASTERN CIRCLE,121,121,0,1181,1181,0,56,56,0,15,15,0,307,307,0,167,167,0,PASSED
+2021-22,NORTHERN CIRCLE,196,196,0,2844,2844,0,25,25,0,61,61,0,512,512,0,124,124,0,PASSED
+2021-22,AGASTHYAVANAM BIOLOGICAL PARK,2,2,0,25,25,0,1,1,0,1,1,0,3,3,0,1,1,0,PASSED
+2021-22,FIELD DIRECTOR (PROJECT TIGER),1,1,0,44,44,0,1,1,0,0,0,0,3,3,0,40,40,0,PASSED
+2021-22,WILDLIFE PALAKKAD,67,67,0,607,607,0,2,2,0,10,10,0,8,8,0,15,15,0,PASSED

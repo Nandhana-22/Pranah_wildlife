@@ -1,0 +1,36 @@
+﻿column_1,column_2,column_3,column_4
+"Sl.
+No",Name of division,No. of incidents,Area affected by fire (Ha)
+TerriTorial diviSion,,,
+1,Thiruvananthapuram,10,13.142
+2,Punalur,11,10.010
+3,Thenmala,10,10.465
+4,Konni,19,25.700
+5,Ranni,20,31.750
+6,Kottayam,19,30.040
+7,Munnar,38,56.810
+8,Marayoor,6,10.400
+9,Kothamangalam,26,24.486
+10,Malayattoor,3,4.000
+11,Chalakudy,10,8.770
+12,Thrissur,11,36.909
+13,Nenmara,12,12.308
+14,Palakkad,15,21.560
+15,Mannarkad,43,72.650
+16,Nilambur South,21,26.950
+17,Nilambur North,23,18.127
+18,Wayanad South,4,3.006
+19,Wayanad North,3,8.705
+20,Kozhikkod,8,10.331
+21,Kasargode,1,3.000
+ToTal,,313,439.119
+WildliFe diviSion,,,
+22,Thiruvananthapuram WL,1,2.500
+23,Periyar East,2,1.490
+24,Silentvalley,3,13.000
+25,Idukki WL,1,0.500
+26,Parambikulam,2,6.500
+27,Peechi WL,6,6.000
+28,Wayanad WL,19,30.165
+ToTal,,34,60.155
+Grand ToTal,,347,499.274

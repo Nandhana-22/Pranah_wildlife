@@ -1,0 +1,33 @@
+﻿column_1,column_2,column_3,column_4,column_5
+"Sl.
+No.",Vehicles,Number,,"Total number of
+vehicles"
+,,"In running
+condition",Not in running condition,
+1,Ambassador car,2,9,11
+2,Ambulance,1,0,1
+3,ATV,1,0,1
+4,Boat,22,8,30
+5,"Mahindra Bolero/Mahindra
+Xylo/XUV/Scorpio/Invader/
+Marazzo/Toyota Qualis",156,18,174
+6,Bus/Minibus,25,3,28
+7,E Rikshaw,0,1,1
+8,Ford Fiesta,1,0,1
+9,Force Gurkha Explorer,21,0,21
+10,Lorry / Mini Lorry,3,0,3
+11,Mahindra Jeep/Thar,216,30,246
+12,Mahindra Verito,2,1,3
+13,Maruthi Gypsy,1,0,1
+14,Maruthi SX4 / Ciaz,16,0,16
+15,Motor cycle,81,74,155
+16,"Scorpio Getaway/Mahindra
+Bolero Camper",38,2,40
+17,Tata Safari,3,0,3
+18,"Tata Indigo/Indica/ Manza/
+Nexon/Tata Sumo",5,3,8
+19,Tata Winger,2,0,2
+20,Toyoto Innova,32,0,32
+21,Yodha Pick-up,9,1,10
+22,Fire Responder,1,0,1
+Total,,638,150,788

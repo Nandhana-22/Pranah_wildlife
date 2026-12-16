@@ -1,0 +1,30 @@
+﻿column_1,column_2,column_3,column_4
+Circle,District,Division,"Extent of Encroachment
+(Ha)"
+Central Circle,Thrissur,Thrissur,191.6903
+,,Chalakkudy,0.2644
+,Ernakulam,Malayattoor,127.6550
+CenTral CirCle ToTal,,,319.6097
+Eastern Circle,Malappuram,Nilambur North,657.8708
+,,Nilambur South,2.1200
+,Palakkad,Palakkad,37.6850
+,,Mannarkkad,635.1787
+,,Nenmara,237.6512
+eaSTern CirCle ToTal,,,1570.5057
+Northern Circle,Kozhikode,Kozhikode,75.4290
+,,Kozhikkode TS,0.5165
+,Wayanad,Wayanad South,705.0679
+,,Wayanad North,230.5123
+,Kannur,Kannur,40.5370
+,Kasargod,Kasargod,5.4370
+norThern CirCle ToTal,,,1057.5007
+"Field Director
+(Periyar TR)",Idukki,Periyar East,4.0060
+Field direCTor (PeriyarTr) ToTal,,,4.0060
+"Field Director
+(Parambikulam
+TR)",Palakkad,Silent Valley,11.5785
+,Kannur,Aralam,2.0000
+,Wayanad,Wayanad WL,0.6428
+Field direCTor (ParamBikulam Tr) ToTal,,,14.2213
+Grand ToTal,,,4973.6949

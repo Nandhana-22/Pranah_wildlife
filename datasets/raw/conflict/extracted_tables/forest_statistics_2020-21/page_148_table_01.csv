@@ -1,0 +1,16 @@
+﻿column_1,column_2,column_3,column_4,column_5,column_6,column_7,column_8,column_9,column_10,column_11,column_12,column_13,column_14,column_15,column_16,column_17,column_18,column_19,column_20,column_21,column_22,column_23,column_24
+,,,,,,,,,,No. of Visitors,,,,,,,,,,,,,"Income
+generated
+(in rupees)"
+,Sl.,,,"Name of Wildlife
+Sanctuary/National Park",,,,,,,,,,,,,,,,,,,
+,No.,,,,District,,,Division,,,,,,,,,,,,,,,
+,,,,,,,,,,,Native,,,Foreigners,,,Students,,,Total,,,
+,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,
+,12,,,Eravikulam NP,,,,,,,125489,,,0,,,56,,,125545,,,26974992
+,13,,,Chinnar WLS,Idukki,,,Munnar wildlife,,,6859,,,2,,,0,,,6861,,,8353058
+,14,,,Pampadum shola NP,,,,,,,413,,,0,,,0,,,413,,,1607416
+,15,,,Chimmony WLS,Thrissur,,,Peechi,,,23531,,,0,,,61,,,23592,,,1859230
+,16,,,Aralam WLS,Kannur,,,Aralam,,,2474,,,0,,,105,,,2579,,,370945
+,TOTAL,,,,,,,,,,491857,,,140,,,15434,,,507431,,,110560832

@@ -1,0 +1,31 @@
+﻿report_year,administrative_unit,serial_no,division_name,division_status,birds_rescued,animals_rescued,total_rescued,source_pdf,source_page
+2023-24,SOUTHERN CIRCLE,1.0,Thiruvananthapuram,identified,134,267,401,forest_statistics_2023-24.pdf,97
+2023-24,SOUTHERN CIRCLE,2.0,Ranni,identified,33,78,111,forest_statistics_2023-24.pdf,97
+2023-24,SOUTHERN CIRCLE,3.0,Punalur,identified,107,143,250,forest_statistics_2023-24.pdf,97
+2023-24,SOUTHERN CIRCLE,4.0,Konni,identified,52,48,100,forest_statistics_2023-24.pdf,97
+2023-24,HIGH RANGE CIRCLE,,,unidentified,8,14,22,forest_statistics_2023-24.pdf,98
+2023-24,HIGH RANGE CIRCLE,1.0,Kothamangalam,identified,25,100,125,forest_statistics_2023-24.pdf,98
+2023-24,HIGH RANGE CIRCLE,2.0,Munnar,identified,1,4,5,forest_statistics_2023-24.pdf,98
+2023-24,HIGH RANGE CIRCLE,3.0,Marayur,identified,0,1,1,forest_statistics_2023-24.pdf,98
+2023-24,HIGH RANGE CIRCLE,4.0,Kottayam,identified,12,52,64,forest_statistics_2023-24.pdf,98
+2023-24,CENTRAL CIRCLE,1.0,Vazhachal,identified,13,63,76,forest_statistics_2023-24.pdf,98
+2023-24,CENTRAL CIRCLE,2.0,Chalakkudy,identified,75,247,322,forest_statistics_2023-24.pdf,98
+2023-24,CENTRAL CIRCLE,3.0,Malayattoor,identified,82,235,317,forest_statistics_2023-24.pdf,98
+2023-24,CENTRAL CIRCLE,4.0,Thrissur,identified,125,576,701,forest_statistics_2023-24.pdf,98
+2023-24,CENTRAL CIRCLE,5.0,SIP,identified,8,24,32,forest_statistics_2023-24.pdf,98
+2023-24,EASTERN CIRCLE,1.0,Mannarkkad,identified,38,115,153,forest_statistics_2023-24.pdf,98
+2023-24,EASTERN CIRCLE,2.0,Nilambur (N),identified,49,146,195,forest_statistics_2023-24.pdf,98
+2023-24,EASTERN CIRCLE,3.0,Nilambur (S),identified,196,121,317,forest_statistics_2023-24.pdf,98
+2023-24,EASTERN CIRCLE,4.0,Palakkad,identified,303,185,488,forest_statistics_2023-24.pdf,98
+2023-24,EASTERN CIRCLE,5.0,Nenmara,identified,49,61,110,forest_statistics_2023-24.pdf,98
+2023-24,NORTHERN CIRCLE,1.0,Kozhikkode,identified,54,411,465,forest_statistics_2023-24.pdf,98
+2023-24,NORTHERN CIRCLE,2.0,Wayanad(N),identified,7,25,32,forest_statistics_2023-24.pdf,98
+2023-24,NORTHERN CIRCLE,3.0,Wayanad(S),identified,17,138,155,forest_statistics_2023-24.pdf,98
+2023-24,NORTHERN CIRCLE,4.0,Kannur,identified,43,184,227,forest_statistics_2023-24.pdf,98
+2023-24,NORTHERN CIRCLE,5.0,Kasargode,identified,50,100,150,forest_statistics_2023-24.pdf,98
+2023-24,FIELD DIRECTOR(PERIYAR TR),1.0,Periyar (E),identified,9,10,19,forest_statistics_2023-24.pdf,98
+2023-24,FIELD DIRECTOR(PERIYAR TR),2.0,Periyar (W),identified,0,7,7,forest_statistics_2023-24.pdf,98
+2023-24,FIELD DIRECTOR(PERIYAR TR),3.0,Idukki,identified,5,2,7,forest_statistics_2023-24.pdf,98
+2023-24,FIELD DIRECTOR(PERIYAR TR),4.0,Munnar WL,identified,1,0,1,forest_statistics_2023-24.pdf,98
+2023-24,FIELD DIRECTOR(PARAMBIKULAM TR),1.0,Wayanad (WL),identified,3,250,253,forest_statistics_2023-24.pdf,99
+2023-24,FIELD DIRECTOR(PARAMBIKULAM TR),2.0,Peechi,identified,0,9,9,forest_statistics_2023-24.pdf,99

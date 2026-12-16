@@ -1,0 +1,13 @@
+﻿column_1,column_2,column_3,column_4,column_5,column_6
+,Class,,,Description,
+,Very Dense forest,,,All lands with tree canopy density of 70% and above,
+,,,,All lands with tree canopy density of 40% and more but,
+,Moderately Dense Forest,,,,
+,,,,less than 70%,
+,,,,,
+,,,,All lands with tree canopy density of 10% and more but less,
+,Open Forest,,,,
+,,,,than 40%,
+,,,,,
+,Scrub,,,Degraded forest lands with canopy density less than 10%,
+,Non-forest,,,Lands not included in any of the above classes,

@@ -1,0 +1,264 @@
+
+================================================================================
+PDF: forest_statistics_2022-23.pdf
+PAGE: 130
+================================================================================
+
+--- PyMuPDF extraction ---
+119
+KERALA FOREST DEPARTMENT
+FOREST STATISTICS 2022-23
+Table 3.7
+Compensation paid to individuals impacted by Human-Wildlife Conflict
+Circle
+Human death
+Human injury
+Cattle loss
+Crop damage 
+&Property 
+loss
+Grand Total
+No. of applicants
+Amount Paid 
+(in lakhs)
+No. of applicants
+Amount Paid 
+(in lakhs)
+No. of applicants
+Amount Paid(in 
+lakhs)
+No. of applicants
+Amount Paid 
+(in lakhs)
+No. of applicants
+Amount Paid  
+(in lakhs)
+SC, Kollam
+24
+57.50
+179
+41.46
+129
+22.98
+730
+56.99
+1062
+178.93
+HRC, Kottayam
+5
+35.00
+109
+35.07
+53
+14.32
+330
+17.45
+497
+101.84
+CC, Thrissur
+11
+47.00
+151
+62.64
+47
+7.80
+381
+35.31
+590
+152.75
+EC, Palakkad
+28
+79.81
+84
+30.86
+50
+9.35
+383
+34.75
+545
+154.77
+NC, Kannur
+25
+92.50
+210
+68.48
+188
+60.94
+2791
+141.03
+3214
+362.95
+ABP, Tvpm
+1
+5.00
+4
+0.54
+3
+0.22
+16
+1.34
+24
+7.10
+FD (PT), 
+Kottayam
+1
+10.00
+11
+5.28
+2
+0.95
+108
+5.24
+122
+21.47
+WL, Palakkad
+4
+10.50
+5
+1.40
+72
+30.10
+517
+27.05
+598
+69.05
+Total
+99
+337.31
+753
+245.73
+544
+146.66
+5256
+319.16
+6652
+1048.86
+3.3  Wild Animal Mortality
+Managing instances where wild animals stray into human settlements and pose a threat to lives and property 
+is governed by the Wildlife (Protection) Act, 1972. As per Section 11 of the Act, such animals may be captured 
+and translocated when deemed necessary for public safety.
+Wildlife mortality occurs due to both natural causes—such as predation and disease—and human-induced 
+factors like habitat destruction, poaching, and conflict. Kerala, with its rich biodiversity and dense human 
+population, faces challenges in safeguarding species such as elephants, tigers, and deer from these threats. 
+The Kerala Forest Department, along with conservation organizations, actively works to mitigate these risks 
+through habitat protection, conservation programs, and public awareness campaigns.
+Efforts to reduce wildlife mortality include the establishment of rescue centers, conservation initiatives 
+in wildlife corridors, and strict enforcement of wildlife protection laws. However, despite these measures, 
+challenges persist, emphasizing the need for sustained conservation efforts and environmentally responsible 
+practices to ensure the long-term survival of Kerala’s diverse wildlife. The wildlife mortality count for the year 
+stood at 736, as detailed in the table below.
+
+
+--- pdfplumber layout extraction ---
+                                                                      
+     FOREST STATISTICS 2022-23                                        
+                                                                      
+                                Table 3.7                             
+                                                                      
+             Compensation paid to individuals impacted by Human-Wildlife Conflict
+                                                                      
+                                              Crop damage             
+                Human death Human injury Cattle loss &Property Grand Total
+                                                loss                  
+                                                                      
+         Circle                                                       
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+     KERALA FOREST DEPARTMENT                                  119    
+                 stnacilppa                                           
+                 fo                                                   
+                 .oN                                                  
+                     diaP                                             
+                     tnuomA                                           
+                       )shkal                                         
+                       ni(                                            
+                           stnacilppa                                 
+                           fo                                         
+                           .oN                                        
+                               diaP                                   
+                               tnuomA                                 
+                                 )shkal                               
+                                 ni(                                  
+                                     stnacilppa                       
+                                     fo                               
+                                     .oN                              
+                                         ni(diaP                      
+                                         tnuomA                       
+                                          )shkal                      
+                                              stnacilppa              
+                                              fo                      
+                                              .oN                     
+                                                   diaP               
+                                                   tnuomA             
+                                                    )shkal            
+                                                    ni(               
+                                                        stnacilppa    
+                                                        fo            
+                                                        .oN           
+                                                             diaP     
+                                                             tnuomA   
+                                                              )shkal  
+                                                              ni(     
+      SC, Kollam 24  57.50 179 41.46 129 22.98 730 56.99 1062 178.93  
+      HRC, Kottayam 5 35.00 109 35.07 53 14.32 330 17.45 497 101.84   
+      CC, Thrissur 11 47.00 151 62.64 47 7.80 381 35.31 590 152.75    
+      EC, Palakkad 28 79.81 84 30.86 50  9.35 383 34.75 545 154.77    
+      NC, Kannur 25  92.50 210 68.48 188 60.94 2791 141.03 3214 362.95
+      ABP, Tvpm   1  5.00  4   0.54  3   0.22 16   1.34 24   7.10     
+      FD (PT),                                                        
+                  1  10.00 11  5.28  2   0.95 108  5.24 122  21.47    
+      Kottayam                                                        
+      WL, Palakkad 4 10.50 5   1.40 72   30.10 517 27.05 598 69.05    
+            Total 99 337.31 753 245.73 544 146.66 5256 319.16 6652 1048.86
+      3.3 Wild Animal Mortality                                       
+      Managing instances where wild animals stray into human settlements and pose a threat to lives and property
+      is governed by the Wildlife (Protection) Act, 1972. As per Section 11 of the Act, such animals may be captured
+      and translocated when deemed necessary for public safety.       
+      Wildlife mortality occurs due to both natural causes—such as predation and disease—and human-induced
+      factors like habitat destruction, poaching, and conflict. Kerala, with its rich biodiversity and dense human
+      population, faces challenges in safeguarding species such as elephants, tigers, and deer from these threats.
+      The Kerala Forest Department, along with conservation organizations, actively works to mitigate these risks
+      through habitat protection, conservation programs, and public awareness campaigns.
+      Efforts to reduce wildlife mortality include the establishment of rescue centers, conservation initiatives
+      in wildlife corridors, and strict enforcement of wildlife protection laws. However, despite these measures,
+      challenges persist, emphasizing the need for sustained conservation efforts and environmentally responsible
+      practices to ensure the long-term survival of Kerala’s diverse wildlife. The wildlife mortality count for the year
+      stood at 736, as detailed in the table below.                   
+

@@ -1,0 +1,39 @@
+﻿column_1,column_2,column_3,column_4,column_5
+,,,,
+SI.No.,English Name,Species Name,IUCN,END
+117,Red-Tipped Halfbeak,Hyporhamphus xanthopterus,VU,KL
+118,Swamp Eel,Monopterus digressus,DD,KL
+119,Eapen’s Swamp Eel,Monopterus eapeni,DD,KL
+120,Malabar Swamp Eel,Monopterus fossorius,EN,KL
+121,Rosen’s Swamp Eel,Monopterus roseni,DD,KL
+122,Malabar Spiny Eel,Macrognathus guentheri,LC,WG
+123,Malabar Tyre-Track Eel,Mastacembelus malabaricus,NE,KL
+124,Western Ghats Glassy Perchlet,Parambassis thomassi,LC,WG
+125,Western Ghats Dario,Dario urops,NE,WG
+126,Common Catpora,Pristolepis marginata,LC,WG
+127,Red Finned Catopra,Pristolepis rubripinnis,NE,KL
+128,Mozambique Tilapia,Oreochromis mossambicus,NT*,Exotic
+129,Day’s Paradise Fish,Pseudosphromenus dayi,VU,KL
+130,Tiger Snakehead,Channa diplogramma,VU,WG
+131,Malabar Puffer Fish,Carinotetraodon travancoricus,VU,WG
+"VU VULNERABLE LC LEAST CONCERN
+EN ENDANGERED NT NEAR THREATENED
+DD DATA DEFICIENT NE NOT EVALUATED
+PROTECTED AREA
+Protected areas in Kerala host the highest species diversity in the state. Kerala has 6 National Parks, 18 Wildlife
+Sanctuaries (including two Tiger Reserves), and one Community Reserve. Together, these areas constitute
+29.84% of the state’s total forest area and play a crucial role in conserving threatened species.
+Table – 1.31
+List of Wildlife Sanctuaries, National Parks, Community Reserve and Biosphere Reserves
+Sl. No. Name Area (km2) Year of formation
+naTional ParKS
+1 Eravikulam National Park 97.000 1978
+2 Periyar National Park* 350.000 1982
+3 Silent Valley National Park 89.520 1984
+4 Anamudi Shola National Park 7.500 2003
+5 Mathikettan Shola National Park 12.817 2003
+6 Pambadum Shola National Park 1.318 2003
+WildliFe SanCTuarieS
+1 Periyar WLS * 777.000 1950
+2 Neyyar Wildlife Sanctuary 128.000 1958
+3 Peechi - Vazhani Wildlife Sanctuary 125.000 1958",,,,

@@ -1,0 +1,26 @@
+﻿column_1,column_2,column_3,column_4,column_5,column_6,column_7
+Sl.No.,Category,"Budget
+Outlay",Release,Expenditure,"% of
+Expenditure
+on Release
+amt","% of
+Expenditure
+on Revised
+Outlay"
+1,"100% State
+Scheme",16938.00,16938.00,16825.53,99.34,99.34
+2,"40% State share
+of CSS 60:40",3044.95,1731.57,1729.73,99.89,56.81
+3,"25% State share
+of CSS 75:25",168.00,0,0,0.00,0.00
+I,"Total State
+share including
+CSS",20150.95,18669.57,18555.26,99.39,92.08
+1,"60% Central
+Share",4567.43,1891.83,1879.88,99.37,41.16
+2,"75% Central
+Share",504.00,0,0,0.00,0.00
+II,"Total Central
+Share",5071.43,1891.83,1879.88,99.37,37.07
+,"Grand Total
+(I+II)",25222.38,20561.40,20435.14,99.39,81.02

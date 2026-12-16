@@ -1,0 +1,29 @@
+﻿column_1,column_2,column_3,column_4,column_5
+Sl. No.,Vehicles,In position (No.),,"Total number
+of vehicles"
+,,"In running
+condition","Not in
+running
+condition",
+1,Alpha Pick up,2,1,3
+2,Ambassador car,3,9,12
+3,Ambulance,2,0,2
+4,Boat,24,6,30
+5,Bolero,117,6,123
+6,Bus/Minibus,23,2,25
+7,E Rikshaw,0,1,1
+8,Ford Fiesta / ATV-1,2,0,2
+9,Gurkha Explorer,2,0,2
+10,Indigo Car,3,2,5
+11,Innova,34,0,34
+12,Invader,9,0,9
+13,Mini Lorry / Lorry,3,2,5
+14,Mahindra Jeep,110,22,132
+15,Mahindra Thar / Camper,138,6,144
+16,Mahindra Xylo/Xuv/ Scorpio,37,0,37
+17,Maruthi Gypsy,1,0,1
+18,Maruthi SX4 / Ciaz,18,0,18
+19,Motor cycle,90,68,158
+20,Scorpio – Get away,9,0,9
+21,Tata Winger/Manza,2,2,4
+22,Toyota Qualis,7,1,8

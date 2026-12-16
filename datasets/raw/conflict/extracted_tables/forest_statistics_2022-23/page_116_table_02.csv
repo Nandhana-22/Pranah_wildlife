@@ -1,0 +1,45 @@
+﻿column_1,column_2,column_3,column_4
+Circle,District,Division,"Extent of
+Encroachment (Ha)"
+"Southern Circle
+Kollam",Pathanamthitta,Konni,10.5898
+,,Ranni,1.7404
+,Kollam,Thenmala,1.9928
+,Thiruvananthapuram,Thiruvananthapuram,0.59202
+SouThern CirCle Kollam ToTal,,,14.915
+"High Range Circle
+Kottayam",Ernakulam,Kothamangalam,434.0366
+,Kottayam,Kottayam,105.8837
+,Idukki,Munnar,1093.5907
+,,Marayoor,0.0300
+,,Mankulam,358.4255
+hiGh ranGe CirCle KoTTayam ToTal,,,1991.9665
+"Central Circle
+Thrissur",Thrissur,Thrissur,191.6903
+,,Chalakkudy,0.2644
+,Ernakulam,Malayattoor,127.6550
+CenTral CirCle ThriSSur ToTal,,,319.6097
+"Eastern Circle
+Palakkad",Malappuram,Nilambur North,657.8708
+,,Nilambur South,2.1200
+,Palakkad,Palakkad,37.6850
+,,Mannarkkad,635.1787
+,,Nenmara,237.6512
+eaSTern CirCle PalaKKad ToTal,,,1570.5057
+"Northern Circle
+Kannur",Kozhikode,Kozhikode,75.4290
+,,Kozhikkode TS,0.5165
+,Wayanad,Wayanad South,705.0679
+,,Wayanad North,230.5123
+,Kannur,Kannur,40.5370
+,Kasargod,Kasargod,7.2670
+norThern CirCle Kannur ToTal,,,1059.3297
+"Field Director (Project
+Tiger) Kottayam",Idukki,Periyar East,4.0060
+Field direCTor (ProjeCT TiGer) KoTTayam ToTal,,,4.006
+"Wildlife Circle
+Palakkad",Palakkad,Silent Valley,11.5785
+,Kannur,Aralam,2.0000
+,Wayanad,Wayanad WL,0.6428
+WildliFe CirCle PalaKKad ToTal,,,14.2213
+Grand ToTal,,,4974.5539

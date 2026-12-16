@@ -1,0 +1,504 @@
+
+================================================================================
+PDF: forest_statistics_2021-22.pdf
+PAGE: 137
+================================================================================
+
+--- PyMuPDF extraction ---
+FOREST STATISTICS 2021-22
+KERALA FOREST DEPARTMENT
+125
+Division
+Range
+Cattle 
+Loss
+Crop 
+Damage
+Death
+House 
+Damage
+Injury
+Property 
+Damage
+WL Idukki
+Idukki
+0
+1
+0
+0
+1
+0
+Thattekkadu
+0
+16
+0
+0
+0
+31
+WL Munnar
+Anamudy shola
+0
+0
+0
+0
+0
+0
+Chinnar
+0
+4
+0
+0
+1
+0
+Eravikulam
+0
+0
+0
+0
+0
+0
+Mathikettam shola
+0
+0
+0
+0
+0
+0
+Pambadum shola
+0
+0
+0
+0
+0
+0
+Shola National 
+Park
+0
+1
+0
+0
+0
+0
+Field Director (Project Tiger) Total
+1
+44
+1
+0
+3
+40
+Parambikulam
+Karimala
+0
+0
+0
+0
+0
+0
+Orukkomban
+0
+0
+0
+0
+0
+0
+Parambikulam
+0
+0
+0
+0
+2
+0
+Sungam
+0
+0
+0
+0
+0
+0
+Silent Valley
+Bhavani
+7
+39
+0
+1
+1
+2
+Silent Valley
+0
+0
+0
+0
+0
+0
+WL Wayanad
+Kurichiyat
+17
+257
+0
+2
+0
+4
+Muthanga
+15
+150
+0
+2
+2
+2
+Sulthan Bathery
+20
+122
+2
+1
+2
+4
+Tholpetty
+4
+8
+0
+1
+0
+2
+WL Peechi
+Chimminy
+3
+5
+0
+0
+1
+0
+Vazhani
+1
+26
+0
+3
+0
+1
+Wildlife Palakkad Total
+67
+607
+2
+10
+8
+15
+Source : e-District portal
+
+
+--- pdfplumber layout extraction ---
+                                                                      
+                                                                      
+     FOREST STATISTICS 2021-22                                        
+                                                                      
+                               Cattle Crop      House      Property   
+         Division     Range                Death      Injury          
+                               Loss Damage      Damage     Damage     
+                  Idukki        0      1    0     0     1    0        
+      WL Idukki                                                       
+                  Thattekkadu   0     16    0     0    0     31       
+                  Anamudy shola 0     0     0     0    0     0        
+                  Chinnar       0     4     0     0     1    0        
+                  Eravikulam    0     0     0     0    0     0        
+      WL Munnar                                                       
+                  Mathikettam shola 0 0     0     0    0     0        
+                  Pambadum shola 0    0     0     0    0     0        
+                  Shola National                                      
+                                0      1    0     0    0     0        
+                  Park                                                
+         Field Director (Project Tiger) Total 1 44 1 0 3     40       
+                  Karimala      0     0     0     0    0     0        
+                  Orukkomban    0     0     0     0    0     0        
+      Parambikulam                                                    
+                  Parambikulam  0     0     0     0    2     0        
+                  Sungam        0     0     0     0    0     0        
+                                                                      
+                  Bhavani       7     39    0     1     1    2        
+      Silent Valley                                                   
+                  Silent Valley 0     0     0     0    0     0        
+                  Kurichiyat    17    257   0     2    0     4        
+                                                                      
+                  Muthanga      15    150   0     2    2     2        
+      WL Wayanad                                                      
+                  Sulthan Bathery 20  122   2     1    2     4        
+                  Tholpetty     4     8     0     1    0     2        
+                  Chimminy      3     5     0     0     1    0        
+      WL Peechi                                                       
+                  Vazhani        1    26    0     3    0     1        
+               Wildlife Palakkad Total 67 607 2   10   8     15       
+                                                                      
+      Source : e-District portal                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+     KERALA FOREST DEPARTMENT                                         
+                                                              125     
+
+
+================================================================================
+PDF: forest_statistics_2021-22.pdf
+PAGE: 144
+================================================================================
+
+--- PyMuPDF extraction ---
+FOREST STATISTICS 2021-22
+KERALA FOREST DEPARTMENT
+132
+Compensation paid to individuals impacted by Human Wildlife Conflict
+The Kerala Forest Department provides compensation to individuals impacted by Human-
+Wildlife Conflict, as per ‘Kerala Rules for Payment of compensation to victims of wild animals 
+1980’. During 2021-22 a total of ₹1310.87 lakhs have been distributed to individuals impacted by 
+Human Wildlife Conflict.
+Table-3.8 
+Compensation paid to individuals impacted by Human Wildlife Conflict
+Circle
+Human 
+death
+Human 
+injury
+Cattle loss
+Crop damage 
+& Property 
+loss
+Grand Total
+No. of 
+applicants
+Amount 
+Paid(in 
+lakhs)
+No. of 
+applicants
+Amount 
+Paid(in 
+lakhs)
+No. of 
+applicants
+Amount 
+Paid(in 
+lakhs)
+No. of 
+applicants
+Amount 
+Paid(in 
+lakhs)
+No. of 
+applicants
+Amount 
+Paid(in 
+lakhs)
+SC, Kollam
+16
+47.00
+107
+28.96
+79
+14.06
+481
+25.87
+683
+115.89
+HRC, 
+Kottayam
+30
+16.10
+116
+18.98
+23
+9.0
+285
+38.76
+454
+82.83
+CC, Thrissur
+18
+76.00
+129
+52.71
+80
+12.15
+780
+74.73
+1007
+215.60
+EC, Palakkad
+52
+176.50
+176
+63.46
+88
+15.05
+1094
+134.70
+1410
+389.71
+NC, Kannur
+33
+103.50
+284
+87.74
+133
+34.85
+3049
+176.73
+3499
+402.82
+ABP, Tvpm
+1
+10.00
+4
+0.38
+2
+0.38
+23
+1.64
+30
+12.40
+FD (PT), 
+Kottayam
+1
+10.00
+5
+0
+1
+0.50
+65
+3.36
+72
+13.86
+WL, Palakkad
+1
+5.00
+9
+2.66
+87
+25.67
+824
+44.42
+921
+77.75
+Total
+152
+444.10
+830
+254.90
+493
+111.66
+6601
+500.21
+8076
+1310.87
+3.3 Wild Animal Mortality
+The capture of wild animals, when they transgress into human settlements and becomes 
+dangerous to human lives and property, is managed under the Wildlife (Protection) Act, 1972. 
+The act allows for the capture and translocation of such wild animals which become dangerous 
+to human lives and property as per provisions of Section 11 of the Act.
+Wildlife mortality, caused by natural factors like predation and disease, as well as human 
+interference such as habitat destruction and poaching, is a global concern. In Kerala, which is 
+rich in biodiversity but densely populated, animals like elephants, tigers, and deer face threats 
+from habitat loss, human-wildlife conflict, and illegal activities. The Kerala Forest Department 
+and conservation organizations work to mitigate these threats through habitat protection, 
+conservation programs, and public awareness campaigns.
+Efforts to reduce wildlife mortality in Kerala include establishing rescue centers, implementing 
+conservation measures in wildlife corridors, and enforcing wildlife protection laws. Despite these 
+
+
+--- pdfplumber layout extraction ---
+                                                                      
+                                                                      
+                                                  FOREST STATISTICS 2021-22
+     Compensation paid to individuals impacted by Human Wildlife Conflict
+                                                                      
+     The Kerala Forest Department provides compensation to individuals impacted by Human-
+     Wildlife Conflict, as per ‘Kerala Rules for Payment of compensation to victims of wild animals
+     1980’. During 2021-22 a total of ₹1310.87 lakhs have been distributed to individuals impacted by
+     Human Wildlife Conflict.                                         
+                                                                      
+                                Table-3.8                             
+         Compensation paid to individuals impacted by Human Wildlife Conflict
+                                             Crop damage              
+                  Human     Human                                     
+                                    Cattle loss & Property Grand Total
+                  death     injury                                    
+                                                loss                  
+         Circle                                                       
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+                                                                      
+     KERALA FOREST DEPARTMENT                                         
+                                                              132     
+                fo                                                    
+                .oN                                                   
+                  stnacilppa                                          
+                     tnuomA ni(diaP )shkal fo                         
+                          .oN                                         
+                            stnacilppa                                
+                              tnuomA ni(diaP )shkal fo                
+                                    .oN                               
+                                     stnacilppa                       
+                                        tnuomA ni(diaP )shkal fo      
+                                              .oN                     
+                                               stnacilppa             
+                                                  tnuomA ni(diaP )shkal fo
+                                                        .oN           
+                                                         stnacilppa   
+                                                            tnuomA ni(diaP )shkal
+      SC, Kollam 16  47.00 107 28.96 79 14.06 481 25.87 683 115.89    
+      HRC,                                                            
+                 30  16.10 116 18.98 23  9.0  285 38.76 454 82.83     
+      Kottayam                                                        
+      CC, Thrissur 18 76.00 129 52.71 80 12.15 780 74.73 1007 215.60  
+      EC, Palakkad 52 176.50 176 63.46 88 15.05 1094 134.70 1410 389.71
+      NC, Kannur 33 103.50 284 87.74 133 34.85 3049 176.73 3499 402.82
+      ABP, Tvpm  1   10.00 4   0.38  2   0.38 23   1.64 30  12.40     
+      FD (PT),                                                        
+                 1   10.00 5    0    1   0.50 65   3.36 72   13.86    
+      Kottayam                                                        
+      WL, Palakkad 1 5.00  9   2.66 87  25.67 824 44.42 921 77.75     
+            Total 152 444.10 830 254.90 493 111.66 6601 500.21 8076 1310.87
+     3.3 Wild Animal Mortality                                        
+     The capture of wild animals, when they transgress into human settlements and becomes
+     dangerous to human lives and property, is managed under the Wildlife (Protection) Act, 1972.
+     The act allows for the capture and translocation of such wild animals which become dangerous
+     to human lives and property as per provisions of Section 11 of the Act.
+     Wildlife mortality, caused by natural factors like predation and disease, as well as human
+     interference such as habitat destruction and poaching, is a global concern. In Kerala, which is
+     rich in biodiversity but densely populated, animals like elephants, tigers, and deer face threats
+     from habitat loss, human-wildlife conflict, and illegal activities. The Kerala Forest Department
+     and conservation organizations work to mitigate these threats through habitat protection,
+     conservation programs, and public awareness campaigns.           
+     Efforts to reduce wildlife mortality in Kerala include establishing rescue centers, implementing
+     conservation measures in wildlife corridors, and enforcing wildlife protection laws. Despite these
+

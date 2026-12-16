@@ -1,0 +1,23 @@
+﻿column_1,column_2,column_3,column_4,column_5,column_6,column_7,column_8,column_9,column_10,column_11,column_12
+,,,,,,In position (No.),,,,,
+,,,,,,,,,,,"Total number
+of vehicles"
+Sl. No.,,,Vehicles,,,,,,Not in,,
+,,,,,,In running,,,,,
+,,,,,,,,,running,,
+,,,,,,condition,,,,,
+,,,,,,,,,condition,,
+,,,,,,,,,,,
+13,,,Mini Lorry / Lorry,,,4,,,1,,5
+14,,,Mahindra Jeep,,,115,,,22,,137
+15,,,Mahindra Thar / Camper,,,138,,,4,,142
+16,,,Mahindra Xylo / Xuv / Scorpio,,,34,,,0,,34
+17,,,Maruthi Gipsy,,,1,,,0,,1
+18,,,Maruthi SX4 / Ciaz,,,16,,,0,,16
+19,,,Mini Van - Tata Ace Magic,,,0,,,2,,2
+20,,,Motor cycle,,,98,,,65,,163
+21,,,Scorpio – Get away,,,9,,,0,,9
+22,,,Tata Winger/Manza,,,2,,,2,,4
+23,,,Toyota Qualis,,,9,,,0,,9
+24,,,Verito Car / Other Cars,,,5,,,0,,5
+TOTAL,,,,,,662,,,131,,793

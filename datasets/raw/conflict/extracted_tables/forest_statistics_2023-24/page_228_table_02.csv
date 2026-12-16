@@ -1,0 +1,40 @@
+﻿column_1,column_2,column_3,column_4,column_5
+SI.No.,English Name,Species Name,IUCN,END
+1,Day’s Round Herring,Dayella malabarica,LC,KL
+2,Carnatic Carp,Barbodes carnaticus,LC,WG
+3,Baker’s Baril,Barilius bakeri,LC,KL
+4,Emerald Baril,Barilius gatensis,LC,WG
+5,Malabar Baril,Barilius malabaricus,NE,WG
+6,Mascara Barb,Dawkinsia assimilis,VU,WG
+7,Exclamation Barb,Dawkinsia exclamatio,EN,KL
+8,Filament Barb,Dawkinsia filamentosa,LC,WG
+9,Rohan’s Barb,Dawkinsia rohani,VU,WG
+10,Three Spot Barb,Dawkinsia rubrotinctus,NE,WG
+11,Malabar Danio,Devario malabaricus,LC,WG
+12,Nilgiri Danio,Devario neilgherriensis,EN,WG
+13,Snakehead Barb,Eechathalakenda ophicephalus,EN,WG
+14,South Indian Flying Barb,Esomus barbatus,LC,WG
+15,Arunachalam’s Stone Sucker,Garra arunachalami,CR,KL
+16,Emarginate Stone Sucker,Garra emarginata,NE,KL
+17,Hughe’s Stone Sucker,Garra hughi,EN,KL
+18,McClelland’s Stone Sucker,Garra mcclellandi,LC,WG
+19,Menon’s Stone Sucker,Garra menoni,VU,KL
+20,Mlappara Stone Sucker,Garra mlapparaensis,NE,KL
+21,Striped Stone Sucket,Garra mullya,LC,WG
+22,Periyar Stone Sucker,Garra periyarensis,VU,KL
+23,Sahyadri Horned Stone Sucker,Garra stenorhynchus,LC,WG
+24,Surendran’s Stone Sucker,Garra surendranathanii,EN,KL
+25,Periyar Latia,Gonorhynchus periyarensis,EN,KL
+26,Nilgiri Melon Barb,Haludaria fasciata,LC,WG
+27,Melon Barb,Haludaria melanampyx,DD,KL
+28,Krishna Carp (Dobson’s Carp),Hypselobarbus dobsoni,DD,WG
+29,Jerdon’s Carp,Hypselobarbus jerdoni,LC,WG
+30,Canara Barb,Hypselobarbus lithopidos,DD,WG
+31,Korhi Barb,Hypselobarbus micropogon,EN,WG
+32,Kurali Barb,Hypselobarbus mussullah,LC,WG
+33,Periyar Barb,Hypselobarbus periyarensis,EN,KL
+34,Red Canarese Barb,Hypselobarbus thomassi,CR,WG
+35,Black Labeo,Labeo nigrescens,NE,WG
+36,Burjor’s Brilliance (Dadio),Laubuca dadiburjori,LC,WG
+37,Periyar Hill Barb,Lepidopygopsis typus,EN,KL
+38,Wayanad Mahseer,Neolissochilus wynaadensis,CR,WG
