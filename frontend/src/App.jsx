@@ -1,7 +1,10 @@
 
 import { Routes, Route } from "react-router-dom";
+
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
+import Dashboard from "./pages/Dashboard";
+import ConflictAnalysis from "./pages/ConflictAnalysis";
 
 function ComingSoon({ title, description }) {
   return (
@@ -22,10 +25,11 @@ export default function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/dashboard" element={<Dashboard />} />
 
         <Route
-          path="/dashboard"
-          element={<ComingSoon title="Intelligence Dashboard" />}
+          path="/analytics"
+          element={<ConflictAnalysis />}
         />
 
         <Route
@@ -41,11 +45,6 @@ export default function App() {
         <Route
           path="/report"
           element={<ComingSoon title="Report an Incident" />}
-        />
-
-        <Route
-          path="/analytics"
-          element={<ComingSoon title="Analytics and Reports" />}
         />
 
         <Route

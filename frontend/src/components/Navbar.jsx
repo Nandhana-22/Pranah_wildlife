@@ -1,15 +1,16 @@
 
 import { Link, NavLink } from "react-router-dom";
-import { Leaf, Menu, X } from "lucide-react";
+import { Shield, Menu, X, LogIn } from "lucide-react";
 import { useState } from "react";
 
 const links = [
-  { name: "Home", path: "/" },
   { name: "Dashboard", path: "/dashboard" },
+  { name: "Conflict Analysis", path: "/analytics" },
   { name: "Risk Prediction", path: "/prediction" },
-  { name: "Conflict Map", path: "/map" },
-  { name: "Analytics", path: "/analytics" },
-  { name: "About", path: "/about" },
+  { name: "Hotspot Map", path: "/hotspots" },
+  { name: "Wildlife", path: "/wildlife" },
+  { name: "Forest Regions", path: "/map" },
+  { name: "About PRANAH", path: "/about" },
 ];
 
 export default function Navbar() {
@@ -19,50 +20,52 @@ export default function Navbar() {
 
   return (
     <header className="navbar">
-      <Link to="/" className="brand" onClick={closeMenu}>
-        <span className="brand-icon">
-          <Leaf size={23} />
-        </span>
+      <div className="navbar-inner">
+        <Link to="/" className="brand" onClick={closeMenu}>
+          <span className="brand-icon">
+            <Shield size={19} />
+          </span>
 
-        <span>
-          <strong>PRANAH</strong>
-          <small>WILDLIFE INTELLIGENCE</small>
-        </span>
-      </Link>
+          <span className="brand-text">
+            <strong>PRANAH</strong>
+            <small>KOLLAM · KERALA</small>
+          </span>
+        </Link>
 
-      <button
-        type="button"
-        className="menu-toggle"
-        onClick={() => setMenuOpen((previous) => !previous)}
-        aria-label={menuOpen ? "Close navigation" : "Open navigation"}
-        aria-expanded={menuOpen}
-      >
-        {menuOpen ? <X size={24} /> : <Menu size={24} />}
-      </button>
+        <button
+          type="button"
+          className="menu-toggle"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          aria-expanded={menuOpen}
+        >
+          {menuOpen ? <X size={23} /> : <Menu size={23} />}
+        </button>
 
-      <nav
-        className={menuOpen ? "nav-links open" : "nav-links"}
-        aria-label="Main navigation"
-      >
-        {links.map((link) => (
-          <NavLink
-            key={link.path}
-            to={link.path}
-            end={link.path === "/"}
+        <nav
+          className={`nav-links ${menuOpen ? "open" : ""}`}
+          aria-label="Main navigation"
+        >
+          {links.map((link) => (
+            <NavLink
+              key={link.path}
+              to={link.path}
+              onClick={closeMenu}
+            >
+              {link.name}
+            </NavLink>
+          ))}
+
+          <Link
+            to="/report"
+            className="nav-signin"
             onClick={closeMenu}
           >
-            {link.name}
-          </NavLink>
-        ))}
-
-        <Link
-          to="/report"
-          className="nav-report"
-          onClick={closeMenu}
-        >
-          Report an Incident
-        </Link>
-      </nav>
+            <LogIn size={15} />
+            Sign In
+          </Link>
+        </nav>
+      </div>
     </header>
   );
 }
